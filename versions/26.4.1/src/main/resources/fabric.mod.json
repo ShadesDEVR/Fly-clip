@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "flyclip",
+  "version": "${version}",
+  "name": "Fly + Clip",
+  "description": "Toggle local flight and noclip with F4. Minecraft 26.4.1.",
+  "authors": ["Nexus"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.nexus.flyclip.FlyClipClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
