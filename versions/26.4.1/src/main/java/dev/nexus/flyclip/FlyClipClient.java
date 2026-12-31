@@ -50,14 +50,14 @@ public final class FlyClipClient implements ClientModInitializer {
             player.getAbilities().flying = true;
             player.setOnGround(false);
             player.setDeltaMovement(Vec3.ZERO);
-            player.displayClientMessage(Component.literal("Fly + Clip: ON"), true);
+            client.gui.setOverlayMessage(Component.literal("Fly + Clip: ON"), false);
         } else {
             player.noPhysics = previousNoPhysics;
             player.getAbilities().mayfly = previousMayFly;
             player.getAbilities().flying = previousFlying;
             player.setDeltaMovement(Vec3.ZERO);
             if (!previousMayFly) player.getAbilities().flying = false;
-            player.displayClientMessage(Component.literal("Fly + Clip: OFF"), true);
+            client.gui.setOverlayMessage(Component.literal("Fly + Clip: OFF"), false);
         }
     }
 
