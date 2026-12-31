@@ -6,7 +6,6 @@ import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.BlockPos;
-import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.phys.Vec3;
@@ -50,14 +49,12 @@ public final class FlyClipClient implements ClientModInitializer {
             player.getAbilities().flying = true;
             player.setOnGround(false);
             player.setDeltaMovement(Vec3.ZERO);
-            client.gui.setOverlayMessage(Component.literal("Fly + Clip: ON"), false);
         } else {
             player.noPhysics = previousNoPhysics;
             player.getAbilities().mayfly = previousMayFly;
             player.getAbilities().flying = previousFlying;
             player.setDeltaMovement(Vec3.ZERO);
             if (!previousMayFly) player.getAbilities().flying = false;
-            client.gui.setOverlayMessage(Component.literal("Fly + Clip: OFF"), false);
         }
     }
 
