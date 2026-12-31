@@ -3,7 +3,7 @@
   "id": "flyclip",
   "version": "${version}",
   "name": "Fly + Clip",
-  "description": "Toggle local flight and noclip with F4. Minecraft 26.4.1.",
+  "description": "Client controls for flight and server-authorized click teleport on Minecraft 26.4.1.",
   "authors": ["Nexus"],
   "license": "MIT",
   "environment": "client",
